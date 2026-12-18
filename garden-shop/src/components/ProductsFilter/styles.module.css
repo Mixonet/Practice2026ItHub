@@ -1,0 +1,43 @@
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 40px;
+  margin-bottom: 40px;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.label {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.input {
+  width: 112px;
+  padding: 8px 16px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.checkbox {
+  width: 36px;
+  height: 36px;
+  accent-color: #339933;
+  cursor: pointer;
+}
+
+.select {
+  width: 200px;
+  padding: 8px 16px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #ffffff;
+  cursor: pointer;
+}

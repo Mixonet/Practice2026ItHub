@@ -1,0 +1,54 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  padding: 16px 32px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #282828;
+  background-color: #ffffff;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #8b8b8b;
+}
+
+.input:focus {
+  border-color: #339933;
+}
+
+.error {
+  margin-top: -8px;
+  font-size: 14px;
+  color: #d32f2f;
+}
+
+.button {
+  margin-top: 16px;
+}
+
+.onGreen .input {
+  background-color: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.onGreen .input::placeholder {
+  color: #ffffff;
+}
+
+.onGreen .input:focus {
+  border-color: #282828;
+}
+
+.onGreen .error {
+  color: #ffffff;
+}

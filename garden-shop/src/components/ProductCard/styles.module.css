@@ -1,0 +1,145 @@
+.card {
+  display: block;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  height: 284px;
+  object-fit: cover;
+  background-color: #f1f3f4;
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background-color: #339933;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.addButton {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  width: calc(100% - 32px);
+  opacity: 0;
+}
+
+.card:hover .addButton {
+  opacity: 1;
+}
+
+.info {
+  padding: 20px 32px 32px;
+  border-top: 1px solid #dddddd;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 16px;
+}
+
+.prices {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.price {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.oldPrice {
+  font-size: 20px;
+  color: #8b8b8b;
+  text-decoration: line-through;
+}.card {
+  display: block;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  height: 284px;
+  object-fit: cover;
+  background-color: #f1f3f4;
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background-color: #339933;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.addButton {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  width: calc(100% - 32px);
+  opacity: 0;
+}
+
+.card:hover .addButton {
+  opacity: 1;
+}
+
+.info {
+  padding: 20px 32px 32px;
+  border-top: 1px solid #dddddd;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 16px;
+}
+
+.prices {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.price {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.oldPrice {
+  font-size: 20px;
+  color: #8b8b8b;
+  text-decoration: line-through;
+}

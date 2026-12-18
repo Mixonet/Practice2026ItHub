@@ -1,0 +1,43 @@
+.button {
+  padding: 16px 32px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button:disabled {
+  cursor: default;
+}
+
+.green {
+  background-color: #339933;
+  color: #ffffff;
+}
+
+.green:hover {
+  background-color: #282828;
+}
+
+.white {
+  background-color: #ffffff;
+  color: #282828;
+}
+
+.white:hover {
+  background-color: #282828;
+  color: #ffffff;
+}
+
+.outlined {
+  background-color: #ffffff;
+  color: #282828;
+  border-color: #282828;
+}
+
+.outlined:disabled {
+  color: #339933;
+  border-color: #ffffff;
+}

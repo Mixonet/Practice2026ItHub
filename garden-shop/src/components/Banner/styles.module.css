@@ -1,0 +1,20 @@
+.banner {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #1f3d1f 0%, #339933 100%);
+}
+
+.title {
+  font-size: 96px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 900px) {
+  .title {
+    font-size: 48px;
+  }
+}

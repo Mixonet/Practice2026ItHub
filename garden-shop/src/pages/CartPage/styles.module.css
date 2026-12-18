@@ -1,0 +1,64 @@
+.page {
+  margin-top: 80px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.order {
+  padding: 32px;
+  border-radius: 12px;
+  background-color: #f1f3f4;
+}
+
+.orderTitle {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.count {
+  font-size: 40px;
+  font-weight: 500;
+  color: #8b8b8b;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+  font-size: 40px;
+  font-weight: 500;
+  color: #8b8b8b;
+}
+
+.sum {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  color: #282828;
+}
+
+@media (max-width: 1000px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}

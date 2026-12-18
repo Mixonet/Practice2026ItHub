@@ -1,0 +1,32 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 64px;
+  font-weight: 700;
+  margin-right: 32px;
+}
+
+.line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #dddddd;
+}
+
+.link {
+  padding: 8px 16px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #8b8b8b;
+  white-space: nowrap;
+}
+
+.link:hover {
+  color: #282828;
+  border-color: #282828;
+}

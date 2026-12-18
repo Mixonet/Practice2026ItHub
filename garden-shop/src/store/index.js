@@ -1,0 +1,18 @@
+import { configureStore } from '@reduxjs/toolkit'
+import productsReducer from './slices/productsSlice'
+import categoriesReducer from './slices/categoriesSlice'
+import cartReducer from './slices/cartSlice'
+
+const store = configureStore({
+  reducer: {
+    products: productsReducer,
+    categories: categoriesReducer,
+    cart: cartReducer,
+  },
+})
+
+store.subscribe(() => {
+  localStorage.setItem('cart', JSON.stringify(store.getState().cart.items))
+})
+
+export default store
